@@ -1,0 +1,179 @@
+/* Reset */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+  }
+  
+  :root {
+    --color-primary: #FF6F00;       /* jasná oranžová */
+    --color-secondary: #FFF5E1;     /* světle béžová */
+    --color-accent: #D32F2F;        /* červená akcent */
+    --color-text: #333333;          /* tmavě šedá */
+    --color-background: #FFFFFF;    /* bílá pozadí */
+    --color-card-bg: #F7E7CE;       /* krémová karta */
+    --color-shadow: rgba(0, 0, 0, 0.1); /* jemný stín */
+  }
+
+
+
+  * {
+    box-sizing: border-box;
+    margin: 0;
+    padding: 0;
+  }
+  
+  header {
+    position: fixed;
+    top: 0;
+    width: 100%;
+    background-color: #fff;
+    padding: 10px 20px;
+    box-shadow: 0 2px 5px rgba(0, 0, 0, 0.1);
+    z-index: 1000;
+  }
+  
+  .navbar {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    flex-wrap: wrap;
+  }
+  
+  .search-container {
+    flex: 1;
+  }
+  
+  .search-input {
+    width: 30%;
+    padding: 8px 12px;
+    font-size: 16px;
+    border: 1px solid #ccc;
+    border-radius: 6px;
+  }
+  
+  .nav-actions {
+    display: flex;
+    gap: 10px;
+    margin-left: 20px;
+  }
+
+  .nav-footer{
+    display: flex;
+    justify-content: space-around;
+
+  }
+  
+  .btn {
+    padding: 8px 14px;
+    font-size: 14px;
+    border: none;
+    background-color: #cc8484;
+    border-radius: 6px;
+    cursor: pointer;
+    transition: background 0.2s;
+  }
+  
+  .btn:hover {
+    background-color: #606458;
+  }
+  
+  .btn-primary {
+    background-color: #ff6347; /* Např. oranžovo-červená jako akcent */
+    color: white;
+  }
+  
+  .btn-primary:hover {
+    background-color: #e5533d;
+  }
+  
+
+  body {
+    background-color: #83b3b4;
+    color: var(--color-text);
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+    margin: 0;
+    padding: 0;
+    height: 100%;
+  }
+  
+  header, footer {
+    position: fixed;
+    left: 0;
+    right: 0;
+    background-color: #000000;
+    z-index: 1000;
+    text-align: center;
+    padding: 0.5rem;
+    box-shadow: 0 2px 4px rgba(0,0,0,0.1);
+    
+  }
+
+ 
+/* Mezi header a footer */
+main {
+    padding-top: 70px;   /* aby obsah nezačínal pod headerem */
+    padding-bottom: 70px;/* aby footer nepřekrýval obsah */
+  }
+
+  header nav ul,
+  footer nav ul{
+    display: flex;
+    justify-content: space-between;
+    
+  }
+
+ /* Footer dole */
+footer {
+    bottom: 0;
+    height: 60px;
+  }
+  
+  .recipe-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+    gap: 1.5rem;
+    padding: 2rem;
+  }
+  
+  .recipe-card {
+    background-color: var(--color-card-bg);
+    border-radius: 12px;
+    overflow: hidden;
+    box-shadow: 0 4px 12px var(--color-shadow);
+    text-align: center;
+    transition: transform 0.2s;
+  }
+  
+  .recipe-card img {
+    width: 100%;
+    height: 200px;
+    object-fit: cover;
+  }
+  
+  .recipe-card h2 {
+    margin: 1rem 0 0.5rem;
+  }
+  
+  .recipe-card p {
+    padding: 0 1rem 1rem;
+    font-size: 0.95rem;
+    color: #555;
+  }
+  
+  
+  button {
+    background-color: var(--color-accent);
+    color: var(--color-background);
+    border: none;
+    border-radius: 5px;
+    padding: 0.7rem 1.2rem;
+    cursor: pointer;
+    font-weight: bold;
+    transition: background-color 0.3s ease;
+  }
+  
+  button:hover {
+    background-color: #B71C1C;
+  }
+  
