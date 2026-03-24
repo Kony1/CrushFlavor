@@ -14,4 +14,6 @@
 -Zápis do DB: Data se uloží (indexace nového záznamu).
 -Zpětná odezva (Callback): Backend po úspěšném zápisu vrací/přesměrovává na index.html (nebo generuje novou verzi indexu), kde už je nový záznam vidět.
 
+## 🕶️ Status: I'll be back.`nStay tuned, časem se k tomu vrátím."
+
 
